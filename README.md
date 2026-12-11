@@ -8,6 +8,10 @@ I'm an Electronics and Communication Engineering undergraduate interested in rob
 - [Indian License Plate Recognition](https://github.com/Mohamed-Fizzaali/indian-license-plate-recognition) — An OpenCV plate detection and OCR pipeline, with a Flask API and Kotlin / Jetpack Compose Android client.
 - [Artify Image Stylization](https://github.com/Mohamed-Fizzaali/AI-Image-Stylization-App) — A Streamlit app with six image styles built using classic OpenCV processing.
 
+## Side projects
+
+- [Low-Resource Android Calendar Widget](https://github.com/Mohamed-Fizzaali/low-resource-android-calendar-widget) — A Kotlin calendar and clock home-screen widget designed to avoid continuous background work.
+
 ## Technologies
 
-C · C++ · Python · Kotlin · STM32 · ESP8266 · OpenCV · Flask · Streamlit
+C · C++ · Python · Kotlin · Android App Widgets · STM32 · ESP8266 · OpenCV · Flask · Streamlit
